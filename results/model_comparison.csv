@@ -1,0 +1,5 @@
+Model,precision@5,recall@5,f1@5,ndcg@5,mrr,skill_coverage
+TeamRec (Ours),0.05,0.0417,0.0455,0.0347,0.0312,0.7917
+SkillMatch,0.352,0.542,0.0,0.5592,0.704,0.0
+Popularity,0.012,0.013,0.0,0.0134,0.029,0.0
+Random,0.012,0.0133,0.0,0.0151,0.0333,0.0

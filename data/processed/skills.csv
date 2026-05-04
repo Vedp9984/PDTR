@@ -1,0 +1,81 @@
+skill_id,skill_name,domain
+0,deep learning,Machine Learning
+1,neural networks,Machine Learning
+2,gradient descent,Machine Learning
+3,backpropagation,Machine Learning
+4,convolutional neural networks,Machine Learning
+5,recurrent neural networks,Machine Learning
+6,transformers,Machine Learning
+7,attention mechanism,Machine Learning
+8,generative adversarial networks,Machine Learning
+9,variational autoencoders,Machine Learning
+10,reinforcement learning,Machine Learning
+11,transfer learning,Machine Learning
+12,meta-learning,Machine Learning
+13,few-shot learning,Machine Learning
+14,federated learning,Machine Learning
+15,continual learning,Machine Learning
+16,multi-task learning,Machine Learning
+17,text classification,Natural Language Processing
+18,sentiment analysis,Natural Language Processing
+19,named entity recognition,Natural Language Processing
+20,machine translation,Natural Language Processing
+21,question answering,Natural Language Processing
+22,text summarization,Natural Language Processing
+23,language modeling,Natural Language Processing
+24,word embeddings,Natural Language Processing
+25,information extraction,Natural Language Processing
+26,dialogue systems,Natural Language Processing
+27,coreference resolution,Natural Language Processing
+28,dependency parsing,Natural Language Processing
+29,object detection,Computer Vision
+30,image segmentation,Computer Vision
+31,image classification,Computer Vision
+32,face recognition,Computer Vision
+33,pose estimation,Computer Vision
+34,optical flow,Computer Vision
+35,3D reconstruction,Computer Vision
+36,image generation,Computer Vision
+37,video understanding,Computer Vision
+38,scene understanding,Computer Vision
+39,visual question answering,Computer Vision
+40,collaborative filtering,Recommender Systems
+41,content-based filtering,Recommender Systems
+42,matrix factorization,Recommender Systems
+43,knowledge graphs,Recommender Systems
+44,session-based recommendation,Recommender Systems
+45,group recommendation,Recommender Systems
+46,bundle recommendation,Recommender Systems
+47,cross-domain recommendation,Recommender Systems
+48,cold-start problem,Recommender Systems
+49,diversity in recommendations,Recommender Systems
+50,graph neural networks,Graph Learning
+51,graph convolutional networks,Graph Learning
+52,graph attention networks,Graph Learning
+53,knowledge graph embedding,Graph Learning
+54,link prediction,Graph Learning
+55,node classification,Graph Learning
+56,community detection,Graph Learning
+57,graph generation,Graph Learning
+58,spectral graph theory,Graph Learning
+59,message passing,Graph Learning
+60,heterogeneous graphs,Graph Learning
+61,association rule mining,Data Mining
+62,frequent pattern mining,Data Mining
+63,clustering,Data Mining
+64,anomaly detection,Data Mining
+65,classification,Data Mining
+66,regression,Data Mining
+67,feature selection,Data Mining
+68,dimensionality reduction,Data Mining
+69,time series analysis,Data Mining
+70,stream mining,Data Mining
+71,search engines,Information Retrieval
+72,query expansion,Information Retrieval
+73,document ranking,Information Retrieval
+74,semantic search,Information Retrieval
+75,dense retrieval,Information Retrieval
+76,sparse retrieval,Information Retrieval
+77,learning to rank,Information Retrieval
+78,evaluation metrics,Information Retrieval
+79,web crawling,Information Retrieval

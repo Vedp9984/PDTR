@@ -1,0 +1,501 @@
+author_id,name,institution,primary_skills,num_papers,h_index
+0,Ben Ahmed,University of California Berkeley,"[""image classification"", ""dependency parsing"", ""text classification""]",15,22
+1,Vikram Brown,EPFL,"[""convolutional neural networks"", ""backpropagation"", ""transfer learning"", ""coreference resolution""]",27,17
+2,Zoe Ahmed,EPFL,"[""time series analysis"", ""knowledge graph embedding""]",9,15
+3,Zhang Kim,Meta AI,"[""machine translation""]",10,11
+4,James Davis,Carnegie Mellon University,"[""knowledge graphs"", ""few-shot learning""]",14,13
+5,Aryan Li,DeepMind,"[""learning to rank"", ""pose estimation"", ""recurrent neural networks""]",16,18
+6,Ben Zhou,Google Research,"[""reinforcement learning"", ""stream mining"", ""video understanding"", ""web crawling""]",26,19
+7,Fatima Wang,EPFL,"[""recurrent neural networks""]",3,25
+8,Kenji Brown,Tsinghua University,"[""meta-learning"", ""cold-start problem""]",15,15
+9,Michael Garcia,Carnegie Mellon University,"[""group recommendation"", ""dialogue systems"", ""optical flow""]",19,20
+10,David Rodriguez,Microsoft Research,"[""machine translation"", ""message passing""]",17,9
+11,Wei Johnson,University of Toronto,"[""attention mechanism"", ""object detection"", ""convolutional neural networks""]",21,13
+12,James Brown,ETH Zurich,"[""query expansion"", ""collaborative filtering""]",14,21
+13,Siddharth Liu,IIIT Hyderabad,"[""sentiment analysis"", ""pose estimation"", ""text classification"", ""image classification""]",16,18
+14,Ishaan Williams,Oxford University,"[""semantic search"", ""graph convolutional networks"", ""bundle recommendation"", ""dependency parsing""]",23,17
+15,Siddharth Brown,Oxford University,"[""federated learning""]",7,21
+16,David Wu,IISc Bangalore,"[""sparse retrieval"", ""generative adversarial networks"", ""diversity in recommendations"", ""cold-start problem""]",22,15
+17,Tom Kim,IIIT Hyderabad,"[""federated learning""]",10,25
+18,James Wilson,Cambridge University,"[""federated learning"", ""video understanding"", ""node classification""]",15,15
+19,Aarav Williams,Peking University,"[""anomaly detection"", ""text summarization"", ""few-shot learning""]",23,27
+20,Sofia Smith,Cambridge University,"[""named entity recognition"", ""cross-domain recommendation""]",17,18
+21,Tom Zhou,University of Toronto,"[""sparse retrieval""]",4,16
+22,Aditya Chen,EPFL,"[""visual question answering"", ""image segmentation"", ""attention mechanism""]",16,29
+23,Yuki Brown,Carnegie Mellon University,"[""frequent pattern mining""]",7,25
+24,Vikram Wilson,IIIT Hyderabad,"[""multi-task learning"", ""heterogeneous graphs""]",13,6
+25,Ishaan Patel,Microsoft Research,"[""coreference resolution"", ""time series analysis"", ""information extraction"", ""visual question answering""]",29,22
+26,Michael Maurya,University of Toronto,"[""continual learning"", ""image classification"", ""dependency parsing"", ""generative adversarial networks""]",24,1
+27,Zhang Rodriguez,MIT,"[""dense retrieval"", ""dependency parsing""]",12,3
+28,Alex Johnson,University of Toronto,"[""convolutional neural networks""]",4,3
+29,Sofia Johnson,Oxford University,"[""frequent pattern mining"", ""coreference resolution"", ""time series analysis""]",19,24
+30,Yuki Singh,University of California Berkeley,"[""image classification"", ""heterogeneous graphs"", ""graph attention networks"", ""word embeddings""]",25,4
+31,Raj Li,Stanford University,"[""graph attention networks"", ""message passing"", ""transformers"", ""meta-learning""]",25,13
+32,Lucas Wu,ETH Zurich,"[""image classification""]",3,7
+33,Vikram Maurya,Tsinghua University,"[""link prediction"", ""language modeling""]",22,15
+34,Hannah Yang,IIIT Hyderabad,"[""community detection""]",9,4
+35,Alex Tanaka,EPFL,"[""transfer learning""]",6,6
+36,Priya Miller,Microsoft Research,"[""coreference resolution"", ""graph convolutional networks"", ""attention mechanism"", ""question answering""]",28,1
+37,Nadia Kim,Oxford University,"[""image generation"", ""link prediction"", ""search engines"", ""frequent pattern mining""]",27,7
+38,Kenji Gupta,IIIT Hyderabad,"[""semantic search""]",3,2
+39,Li Anderson,OpenAI,"[""semantic search""]",8,17
+40,Tom Garcia,Carnegie Mellon University,"[""classification""]",7,28
+41,Elena Brown,Microsoft Research,"[""image segmentation""]",5,4
+42,Yuki Johnson,Carnegie Mellon University,"[""web crawling""]",9,14
+43,Zhang Singh,EPFL,"[""pose estimation"", ""dialogue systems"", ""collaborative filtering""]",16,9
+44,Omar Davis,MIT,"[""spectral graph theory"", ""collaborative filtering"", ""variational autoencoders""]",17,15
+45,Yuki Chen,ETH Zurich,"[""dimensionality reduction""]",12,17
+46,Ishaan Davis,Peking University,"[""generative adversarial networks"", ""image classification"", ""cross-domain recommendation""]",16,6
+47,Riya Xu,IIIT Hyderabad,"[""evaluation metrics"", ""feature selection"", ""neural networks""]",16,10
+48,Aryan Zhang,University of California Berkeley,"[""pose estimation"", ""federated learning""]",17,24
+49,Wei Davis,University of Toronto,"[""image generation"", ""learning to rank"", ""dialogue systems""]",18,7
+50,Siddharth Kim,Meta AI,"[""transfer learning""]",7,27
+51,James Anderson,Oxford University,"[""matrix factorization""]",8,21
+52,Ishaan Garcia,University of California Berkeley,"[""stream mining"", ""link prediction"", ""search engines"", ""neural networks""]",22,3
+53,Chen Rodriguez,IIT Bombay,"[""cross-domain recommendation""]",5,18
+54,Chen Martin,Google Research,"[""recurrent neural networks"", ""visual question answering""]",9,29
+55,Akira Zhang,Google Research,"[""dialogue systems"", ""image classification"", ""few-shot learning""]",15,25
+56,Wei Zhang,Cambridge University,"[""web crawling"", ""named entity recognition"", ""image segmentation"", ""machine translation""]",29,29
+57,Priya Ahmed,EPFL,"[""matrix factorization"", ""graph attention networks""]",12,9
+58,Aryan Liu,EPFL,"[""heterogeneous graphs""]",7,7
+59,Sam Li,ETH Zurich,"[""object detection"", ""dependency parsing"", ""backpropagation""]",26,13
+60,Lucas Kim,Google Research,"[""3D reconstruction""]",5,21
+61,Sofia Liu,Cambridge University,"[""backpropagation"", ""federated learning"", ""pose estimation""]",26,19
+62,Ishaan Anderson,Meta AI,"[""sparse retrieval""]",6,12
+63,Li Martin,IIT Bombay,"[""diversity in recommendations""]",5,7
+64,Raj Ahmed,Carnegie Mellon University,"[""bundle recommendation"", ""node classification""]",14,22
+65,Lucas Smith,Peking University,"[""continual learning"", ""scene understanding"", ""anomaly detection""]",14,22
+66,Priya Lee,Meta AI,"[""video understanding"", ""stream mining"", ""multi-task learning"", ""word embeddings""]",21,22
+67,Nadia Taylor,Peking University,"[""evaluation metrics"", ""query expansion""]",10,13
+68,Wei Xu,Peking University,"[""scene understanding""]",7,7
+69,Raj Wu,IBM Research,"[""message passing"", ""community detection"", ""coreference resolution""]",20,16
+70,David Taylor,IBM Research,"[""image generation""]",8,22
+71,Lucas Brown,ETH Zurich,"[""visual question answering"", ""dependency parsing""]",10,5
+72,Aditya Anderson,Carnegie Mellon University,"[""heterogeneous graphs"", ""evaluation metrics""]",9,15
+73,Priya Zhang,Microsoft Research,"[""diversity in recommendations"", ""clustering""]",8,8
+74,Chen Tanaka,Meta AI,"[""few-shot learning""]",2,8
+75,Elena Wu,DeepMind,"[""transformers"", ""search engines"", ""image classification"", ""continual learning""]",19,5
+76,Sam Taylor,Meta AI,"[""community detection"", ""evaluation metrics"", ""anomaly detection""]",23,27
+77,Wei Maurya,Tsinghua University,"[""heterogeneous graphs"", ""graph generation""]",13,25
+78,Hannah Xu,Tsinghua University,"[""regression"", ""frequent pattern mining"", ""image segmentation""]",14,15
+79,Amara Wang,University of Toronto,"[""image segmentation"", ""optical flow"", ""matrix factorization""]",19,29
+80,Carlos Davis,ETH Zurich,"[""diversity in recommendations"", ""named entity recognition""]",10,3
+81,Priya Martin,Stanford University,"[""time series analysis"", ""message passing"", ""knowledge graph embedding""]",11,7
+82,Priya Liu,Microsoft Research,"[""document ranking""]",5,16
+83,Aarav Li,IIIT Hyderabad,"[""diversity in recommendations"", ""knowledge graph embedding"", ""dimensionality reduction""]",12,26
+84,Zoe Zhang,Tsinghua University,"[""frequent pattern mining"", ""dependency parsing""]",6,14
+85,Siddharth Ahmed,Oxford University,"[""knowledge graphs"", ""graph convolutional networks"", ""question answering"", ""message passing""]",25,20
+86,Vikram Ahmed,Meta AI,"[""dense retrieval"", ""query expansion"", ""backpropagation"", ""reinforcement learning""]",26,5
+87,Sam Garcia,Microsoft Research,"[""pose estimation""]",5,11
+88,Feng Maurya,Meta AI,"[""knowledge graphs"", ""cold-start problem"", ""3D reconstruction""]",12,9
+89,Ana Miller,Stanford University,"[""time series analysis""]",6,12
+90,Gautam Tanaka,MIT,"[""recurrent neural networks""]",0,8
+91,Fatima Xu,Oxford University,"[""web crawling""]",8,8
+92,Carlos Miller,ETH Zurich,"[""query expansion""]",4,15
+93,Ishaan Wilson,Cambridge University,"[""question answering"", ""learning to rank"", ""federated learning""]",18,10
+94,Aryan Singh,IIT Bombay,"[""visual question answering""]",7,22
+95,Nadia Liu,EPFL,"[""variational autoencoders"", ""dense retrieval""]",11,4
+96,Laura Yang,Stanford University,"[""query expansion""]",6,12
+97,Vikram Martin,MIT,"[""generative adversarial networks"", ""anomaly detection"", ""knowledge graphs""]",24,28
+98,Priya Xu,Oxford University,"[""few-shot learning"", ""node classification"", ""bundle recommendation"", ""spectral graph theory""]",26,14
+99,Elena Williams,DeepMind,"[""evaluation metrics"", ""dimensionality reduction"", ""association rule mining""]",26,14
+100,Li Yang,DeepMind,"[""transfer learning"", ""3D reconstruction""]",11,8
+101,Sam Singh,Cambridge University,"[""knowledge graphs"", ""backpropagation"", ""clustering"", ""content-based filtering""]",29,16
+102,Feng Li,Tsinghua University,"[""knowledge graphs"", ""3D reconstruction"", ""sparse retrieval""]",22,18
+103,Aarav Patel,Meta AI,"[""reinforcement learning"", ""image segmentation""]",12,16
+104,Wei Wilson,DeepMind,"[""heterogeneous graphs"", ""frequent pattern mining""]",15,26
+105,Aditya Brown,Peking University,"[""dependency parsing"", ""graph convolutional networks"", ""image classification""]",18,22
+106,Zhang Li,IIIT Hyderabad,"[""stream mining"", ""feature selection"", ""session-based recommendation"", ""link prediction""]",33,11
+107,Maria Wang,University of California Berkeley,"[""optical flow"", ""visual question answering"", ""face recognition"", ""object detection""]",23,24
+108,Fatima Lee,Cambridge University,"[""dimensionality reduction""]",4,7
+109,Feng Williams,Peking University,"[""3D reconstruction"", ""dense retrieval"", ""feature selection"", ""sparse retrieval""]",17,4
+110,Fatima Kumar,Peking University,"[""bundle recommendation"", ""text summarization""]",10,1
+111,Vikram Davis,Peking University,"[""recurrent neural networks"", ""transformers"", ""stream mining""]",21,23
+112,Carlos Tanaka,OpenAI,"[""few-shot learning"", ""neural networks"", ""document ranking"", ""image generation""]",24,16
+113,Riya Lee,OpenAI,"[""transformers"", ""face recognition""]",9,4
+114,Amara Liu,Oxford University,"[""variational autoencoders"", ""document ranking"", ""transformers"", ""named entity recognition""]",22,26
+115,Yuki Kumar,University of California Berkeley,"[""image classification""]",10,18
+116,Priya Smith,DeepMind,"[""regression"", ""cold-start problem""]",16,30
+117,Riya Kumar,IISc Bangalore,"[""visual question answering"", ""query expansion"", ""web crawling"", ""attention mechanism""]",23,24
+118,Aryan Wilson,Carnegie Mellon University,"[""coreference resolution"", ""pose estimation""]",14,6
+119,Hannah Garcia,MIT,"[""machine translation""]",13,14
+120,Riya Wang,Peking University,"[""video understanding"", ""convolutional neural networks"", ""object detection"", ""image generation""]",32,23
+121,Sam Brown,ETH Zurich,"[""pose estimation"", ""dense retrieval""]",11,14
+122,Ben Rodriguez,Oxford University,"[""named entity recognition"", ""optical flow""]",9,3
+123,Alex Garcia,DeepMind,"[""sparse retrieval"", ""query expansion"", ""image generation""]",10,4
+124,Sam Wang,IIIT Hyderabad,"[""graph convolutional networks"", ""optical flow"", ""anomaly detection""]",22,16
+125,Riya Brown,University of Toronto,"[""node classification""]",2,20
+126,Ishaan Ahmed,IIT Bombay,"[""object detection""]",6,19
+127,Aditya Wilson,OpenAI,"[""document ranking"", ""recurrent neural networks"", ""text summarization""]",10,17
+128,Riya Zhou,OpenAI,"[""language modeling"", ""semantic search"", ""node classification""]",31,3
+129,Sarah Li,University of Toronto,"[""matrix factorization"", ""content-based filtering"", ""few-shot learning"", ""machine translation""]",23,14
+130,Siddharth Kumar,University of Toronto,"[""stream mining"", ""convolutional neural networks"", ""spectral graph theory"", ""transfer learning""]",26,9
+131,Li Chen,Meta AI,"[""classification"", ""deep learning"", ""time series analysis"", ""message passing""]",26,2
+132,Fatima Patel,Stanford University,"[""web crawling"", ""clustering"", ""community detection""]",22,7
+133,James Rodriguez,OpenAI,"[""image generation"", ""community detection""]",19,4
+134,Aditya Tanaka,IIIT Hyderabad,"[""machine translation"", ""visual question answering""]",10,1
+135,Wei Martin,University of California Berkeley,"[""dependency parsing""]",13,15
+136,Ben Tanaka,IBM Research,"[""clustering"", ""video understanding""]",11,23
+137,James Martin,Oxford University,"[""heterogeneous graphs"", ""image classification"", ""spectral graph theory"", ""stream mining""]",28,13
+138,Fatima Zhou,Meta AI,"[""generative adversarial networks"", ""3D reconstruction""]",8,11
+139,Sofia Kim,Peking University,"[""image generation""]",9,27
+140,Siddharth Yang,OpenAI,"[""graph generation"", ""dimensionality reduction""]",8,12
+141,Lucas Rodriguez,IIT Bombay,"[""spectral graph theory"", ""content-based filtering"", ""word embeddings"", ""image segmentation""]",23,13
+142,Gautam Yang,Microsoft Research,"[""recurrent neural networks"", ""collaborative filtering"", ""heterogeneous graphs"", ""cold-start problem""]",28,22
+143,Chen Miller,IBM Research,"[""multi-task learning""]",4,19
+144,Lucas Yang,University of California Berkeley,"[""community detection""]",7,17
+145,Sam Ahmed,Carnegie Mellon University,"[""graph attention networks"", ""named entity recognition""]",10,16
+146,Ishaan Lee,University of Toronto,"[""reinforcement learning"", ""matrix factorization"", ""dimensionality reduction"", ""cold-start problem""]",29,21
+147,Vikram Anderson,Peking University,"[""image segmentation""]",5,8
+148,Ana Martin,DeepMind,"[""meta-learning""]",8,6
+149,Laura Zhang,University of Toronto,"[""recurrent neural networks""]",2,26
+150,Alex Kumar,EPFL,"[""cross-domain recommendation"", ""node classification"", ""sentiment analysis""]",19,17
+151,Priya Singh,Carnegie Mellon University,"[""question answering"", ""text summarization""]",10,20
+152,Nadia Smith,Oxford University,"[""clustering"", ""semantic search""]",12,8
+153,Sam Tanaka,DeepMind,"[""spectral graph theory"", ""face recognition"", ""neural networks""]",15,29
+154,Kenji Taylor,Google Research,"[""variational autoencoders"", ""community detection""]",16,19
+155,Laura Tanaka,Microsoft Research,"[""face recognition"", ""spectral graph theory"", ""scene understanding"", ""information extraction""]",31,28
+156,Sarah Chen,Google Research,"[""cold-start problem"", ""document ranking""]",13,19
+157,Kenji Wang,MIT,"[""gradient descent"", ""graph neural networks"", ""3D reconstruction""]",18,19
+158,Alex Zhou,EPFL,"[""image generation"", ""object detection"", ""learning to rank"", ""group recommendation""]",27,21
+159,Fatima Smith,Peking University,"[""text classification"", ""meta-learning"", ""recurrent neural networks""]",17,26
+160,Riya Anderson,University of Toronto,"[""multi-task learning"", ""transfer learning"", ""video understanding""]",14,24
+161,Priya Garcia,Google Research,"[""multi-task learning"", ""time series analysis""]",9,17
+162,Sofia Zhou,Peking University,"[""question answering"", ""face recognition"", ""association rule mining""]",17,24
+163,Ben Maurya,EPFL,"[""sentiment analysis""]",11,28
+164,Omar Yang,Tsinghua University,"[""transfer learning"", ""graph neural networks"", ""neural networks""]",27,18
+165,Michael Taylor,University of California Berkeley,"[""semantic search"", ""cold-start problem"", ""cross-domain recommendation""]",22,22
+166,Gautam Miller,IIIT Hyderabad,"[""web crawling""]",10,11
+167,Amara Tanaka,Stanford University,"[""scene understanding"", ""graph attention networks"", ""federated learning"", ""text classification""]",17,2
+168,Laura Miller,EPFL,"[""meta-learning""]",4,29
+169,Nadia Maurya,Oxford University,"[""time series analysis"", ""knowledge graph embedding"", ""dense retrieval""]",20,29
+170,Priya Tanaka,IISc Bangalore,"[""frequent pattern mining""]",6,14
+171,Michael Gupta,Google Research,"[""community detection"", ""image segmentation"", ""bundle recommendation"", ""meta-learning""]",31,18
+172,Maria Anderson,Carnegie Mellon University,"[""3D reconstruction"", ""word embeddings"", ""continual learning"", ""spectral graph theory""]",26,22
+173,Feng Tanaka,University of Toronto,"[""transformers""]",7,8
+174,Carlos Wu,ETH Zurich,"[""generative adversarial networks"", ""stream mining""]",9,19
+175,Feng Xu,IISc Bangalore,"[""matrix factorization"", ""sentiment analysis""]",16,1
+176,James Yang,Tsinghua University,"[""multi-task learning"", ""time series analysis""]",13,26
+177,Elena Chen,MIT,"[""multi-task learning""]",3,12
+178,Hannah Singh,Stanford University,"[""gradient descent"", ""text summarization"", ""pose estimation""]",21,5
+179,Priya Patel,OpenAI,"[""generative adversarial networks""]",2,15
+180,Michael Patel,IBM Research,"[""graph generation""]",5,8
+181,Akira Williams,OpenAI,"[""spectral graph theory"", ""backpropagation"", ""attention mechanism""]",17,28
+182,Omar Martin,DeepMind,"[""frequent pattern mining""]",4,3
+183,Ana Lee,Tsinghua University,"[""generative adversarial networks"", ""multi-task learning""]",7,20
+184,Li Liu,Meta AI,"[""spectral graph theory"", ""anomaly detection"", ""learning to rank""]",13,4
+185,Ben Yang,EPFL,"[""node classification"", ""graph generation""]",11,14
+186,Lucas Xu,Meta AI,"[""graph convolutional networks"", ""knowledge graph embedding"", ""meta-learning"", ""collaborative filtering""]",28,11
+187,Ishaan Li,Carnegie Mellon University,"[""heterogeneous graphs"", ""generative adversarial networks""]",16,27
+188,Ana Brown,Stanford University,"[""meta-learning"", ""cross-domain recommendation"", ""multi-task learning"", ""search engines""]",25,19
+189,Wei Rodriguez,Meta AI,"[""continual learning"", ""graph attention networks"", ""group recommendation""]",16,28
+190,Zoe Kumar,ETH Zurich,"[""few-shot learning"", ""document ranking"", ""anomaly detection""]",20,5
+191,Sarah Johnson,IIIT Hyderabad,"[""session-based recommendation""]",7,12
+192,Ben Wilson,IIIT Hyderabad,"[""document ranking"", ""dependency parsing"", ""link prediction""]",18,25
+193,Wei Ahmed,Peking University,"[""backpropagation"", ""language modeling"", ""optical flow""]",16,30
+194,Lucas Li,Oxford University,"[""language modeling""]",6,19
+195,Omar Brown,IBM Research,"[""backpropagation"", ""transfer learning""]",12,7
+196,Nadia Martin,University of Toronto,"[""knowledge graphs"", ""machine translation"", ""cross-domain recommendation"", ""visual question answering""]",27,25
+197,Yuki Smith,Oxford University,"[""transformers""]",6,6
+198,Alex Taylor,DeepMind,"[""optical flow""]",10,22
+199,Raj Miller,University of California Berkeley,"[""knowledge graph embedding"", ""optical flow"", ""coreference resolution"", ""classification""]",25,12
+200,Raj Chen,Peking University,"[""dense retrieval"", ""frequent pattern mining"", ""feature selection""]",20,2
+201,Gautam Liu,ETH Zurich,"[""deep learning""]",10,10
+202,Feng Wilson,University of Toronto,"[""face recognition"", ""video understanding""]",14,4
+203,Aarav Miller,EPFL,"[""text summarization"", ""multi-task learning"", ""cold-start problem"", ""dimensionality reduction""]",37,17
+204,Maria Brown,Carnegie Mellon University,"[""recurrent neural networks"", ""node classification"", ""gradient descent"", ""spectral graph theory""]",34,28
+205,Li Singh,University of California Berkeley,"[""document ranking"", ""graph convolutional networks"", ""knowledge graph embedding"", ""video understanding""]",33,13
+206,Aditya Lee,Google Research,"[""web crawling"", ""spectral graph theory""]",15,3
+207,Raj Yang,Meta AI,"[""image classification""]",3,19
+208,Omar Patel,Peking University,"[""graph neural networks""]",12,24
+209,Lucas Johnson,University of California Berkeley,"[""question answering"", ""variational autoencoders"", ""classification""]",25,17
+210,Sofia Gupta,University of California Berkeley,"[""session-based recommendation"", ""sentiment analysis"", ""image segmentation""]",19,5
+211,Ishaan Gupta,Carnegie Mellon University,"[""learning to rank"", ""named entity recognition""]",11,6
+212,Siddharth Maurya,Oxford University,"[""query expansion"", ""web crawling"", ""content-based filtering"", ""collaborative filtering""]",22,15
+213,Amara Miller,Google Research,"[""scene understanding"", ""3D reconstruction"", ""dense retrieval"", ""attention mechanism""]",21,17
+214,Amara Kumar,Peking University,"[""graph generation"", ""convolutional neural networks"", ""attention mechanism"", ""cross-domain recommendation""]",43,3
+215,Ana Smith,DeepMind,"[""message passing"", ""semantic search"", ""stream mining"", ""recurrent neural networks""]",20,30
+216,Yuki Tanaka,OpenAI,"[""content-based filtering"", ""learning to rank""]",5,17
+217,Chen Anderson,Cambridge University,"[""few-shot learning"", ""knowledge graphs"", ""reinforcement learning"", ""anomaly detection""]",30,2
+218,Hannah Wang,Cambridge University,"[""community detection"", ""feature selection"", ""regression"", ""evaluation metrics""]",26,12
+219,Michael Zhou,IISc Bangalore,"[""diversity in recommendations"", ""graph attention networks"", ""knowledge graphs""]",24,2
+220,Lucas Chen,University of Toronto,"[""image generation"", ""face recognition"", ""learning to rank"", ""named entity recognition""]",27,3
+221,Zhang Taylor,Microsoft Research,"[""session-based recommendation"", ""visual question answering""]",14,5
+222,Zoe Wang,IIIT Hyderabad,"[""visual question answering""]",7,13
+223,Carlos Taylor,IBM Research,"[""link prediction""]",7,12
+224,Aditya Li,OpenAI,"[""language modeling"", ""coreference resolution"", ""knowledge graphs""]",14,7
+225,Gautam Davis,University of California Berkeley,"[""variational autoencoders"", ""video understanding""]",16,17
+226,Vikram Xu,IISc Bangalore,"[""knowledge graphs""]",7,5
+227,Zoe Liu,IISc Bangalore,"[""machine translation"", ""language modeling""]",18,26
+228,David Williams,DeepMind,"[""recurrent neural networks"", ""graph attention networks"", ""bundle recommendation"", ""image segmentation""]",27,20
+229,Kenji Wilson,OpenAI,"[""object detection"", ""dimensionality reduction"", ""image segmentation"", ""visual question answering""]",25,29
+230,Fatima Li,IBM Research,"[""message passing"", ""image generation"", ""cold-start problem"", ""anomaly detection""]",29,14
+231,David Xu,Tsinghua University,"[""learning to rank"", ""text classification""]",10,2
+232,Sarah Yang,University of California Berkeley,"[""stream mining"", ""few-shot learning"", ""regression""]",14,10
+233,Ana Wilson,IBM Research,"[""optical flow"", ""graph generation""]",13,5
+234,Raj Brown,MIT,"[""graph generation"", ""session-based recommendation""]",8,14
+235,Alex Liu,Google Research,"[""image segmentation"", ""diversity in recommendations"", ""reinforcement learning""]",21,8
+236,Aryan Xu,Peking University,"[""sentiment analysis"", ""text classification"", ""convolutional neural networks""]",18,30
+237,Sarah Wang,IISc Bangalore,"[""heterogeneous graphs"", ""graph generation""]",11,1
+238,Ana Ahmed,IISc Bangalore,"[""coreference resolution"", ""named entity recognition"", ""stream mining""]",10,17
+239,Kenji Johnson,Meta AI,"[""continual learning"", ""transformers"", ""image segmentation""]",20,21
+240,Ben Xu,IIT Bombay,"[""sparse retrieval"", ""dimensionality reduction"", ""gradient descent"", ""classification""]",30,8
+241,Chen Kumar,IIT Bombay,"[""deep learning"", ""evaluation metrics"", ""group recommendation"", ""image segmentation""]",33,14
+242,Elena Taylor,Google Research,"[""feature selection""]",4,3
+243,Tom Rodriguez,OpenAI,"[""diversity in recommendations""]",5,2
+244,Nadia Li,Google Research,"[""gradient descent"", ""group recommendation"", ""generative adversarial networks""]",18,8
+245,Zhang Williams,IIIT Hyderabad,"[""text classification"", ""recurrent neural networks"", ""group recommendation""]",19,11
+246,Elena Xu,DeepMind,"[""association rule mining"", ""language modeling"", ""text classification"", ""generative adversarial networks""]",29,2
+247,Akira Wu,Peking University,"[""recurrent neural networks"", ""collaborative filtering""]",8,17
+248,Omar Xu,Google Research,"[""face recognition"", ""convolutional neural networks"", ""word embeddings"", ""image generation""]",27,28
+249,Alex Yang,Meta AI,"[""optical flow"", ""continual learning"", ""cross-domain recommendation""]",24,29
+250,Omar Williams,OpenAI,"[""diversity in recommendations"", ""knowledge graphs"", ""language modeling"", ""clustering""]",33,12
+251,Ana Williams,IIIT Hyderabad,"[""reinforcement learning"", ""node classification"", ""learning to rank"", ""language modeling""]",23,10
+252,Kenji Kumar,Google Research,"[""learning to rank"", ""link prediction"", ""question answering"", ""community detection""]",18,15
+253,Maria Smith,Google Research,"[""3D reconstruction"", ""attention mechanism"", ""variational autoencoders"", ""graph convolutional networks""]",24,17
+254,David Ahmed,Stanford University,"[""learning to rank"", ""community detection""]",9,5
+255,Amara Johnson,Stanford University,"[""bundle recommendation"", ""diversity in recommendations"", ""query expansion""]",16,20
+256,Chen Taylor,Oxford University,"[""cross-domain recommendation"", ""community detection"", ""variational autoencoders"", ""document ranking""]",23,17
+257,Michael Liu,MIT,"[""3D reconstruction"", ""image classification"", ""federated learning""]",10,24
+258,Elena Miller,ETH Zurich,"[""search engines"", ""continual learning"", ""pose estimation"", ""graph generation""]",24,20
+259,Siddharth Gupta,Carnegie Mellon University,"[""text classification""]",4,15
+260,Elena Zhang,IIIT Hyderabad,"[""transfer learning"", ""collaborative filtering"", ""session-based recommendation"", ""generative adversarial networks""]",26,18
+261,Kenji Zhang,IBM Research,"[""machine translation"", ""text summarization"", ""bundle recommendation""]",18,8
+262,Ben Gupta,MIT,"[""image segmentation"", ""clustering""]",20,12
+263,Wei Singh,IISc Bangalore,"[""message passing"", ""stream mining"", ""multi-task learning""]",16,29
+264,Laura Liu,Oxford University,"[""feature selection"", ""graph attention networks"", ""document ranking"", ""variational autoencoders""]",30,11
+265,Amara Maurya,IIT Bombay,"[""regression"", ""session-based recommendation"", ""multi-task learning"", ""stream mining""]",26,6
+266,Carlos Martin,IBM Research,"[""continual learning""]",6,5
+267,Laura Garcia,Google Research,"[""content-based filtering"", ""dependency parsing""]",7,17
+268,Kenji Yang,ETH Zurich,"[""face recognition""]",8,21
+269,Wei Kim,IIIT Hyderabad,"[""scene understanding"", ""evaluation metrics""]",7,3
+270,Sofia Tanaka,Oxford University,"[""dense retrieval"", ""semantic search""]",12,6
+271,Zoe Lee,Carnegie Mellon University,"[""backpropagation""]",11,2
+272,Yuki Kim,IISc Bangalore,"[""document ranking"", ""knowledge graph embedding""]",8,21
+273,Aditya Miller,Microsoft Research,"[""scene understanding"", ""association rule mining"", ""image classification""]",22,10
+274,Riya Martin,Oxford University,"[""message passing"", ""dialogue systems"", ""knowledge graphs"", ""learning to rank""]",28,11
+275,Li Williams,IBM Research,"[""graph convolutional networks"", ""multi-task learning"", ""cross-domain recommendation""]",20,18
+276,Aryan Lee,Tsinghua University,"[""message passing"", ""continual learning""]",17,15
+277,Hannah Davis,Peking University,"[""transformers""]",3,13
+278,Priya Johnson,University of Toronto,"[""content-based filtering"", ""document ranking""]",7,7
+279,David Miller,Microsoft Research,"[""clustering"", ""visual question answering"", ""gradient descent"", ""transfer learning""]",30,17
+280,Sam Johnson,Stanford University,"[""semantic search"", ""group recommendation""]",12,2
+281,Kenji Miller,Meta AI,"[""image generation"", ""dimensionality reduction"", ""neural networks"", ""few-shot learning""]",35,5
+282,Michael Wilson,IIT Bombay,"[""bundle recommendation"", ""recurrent neural networks"", ""graph convolutional networks"", ""transformers""]",29,18
+283,Wei Kumar,IBM Research,"[""diversity in recommendations""]",3,15
+284,Ben Davis,Google Research,"[""graph neural networks""]",9,26
+285,Chen Gupta,University of Toronto,"[""anomaly detection"", ""recurrent neural networks"", ""convolutional neural networks"", ""text classification""]",22,26
+286,Sarah Patel,University of Toronto,"[""named entity recognition"", ""learning to rank"", ""classification"", ""text classification""]",27,30
+287,Li Garcia,IBM Research,"[""evaluation metrics"", ""scene understanding"", ""dense retrieval"", ""knowledge graphs""]",25,27
+288,Sofia Rodriguez,Google Research,"[""query expansion"", ""scene understanding"", ""heterogeneous graphs"", ""gradient descent""]",23,11
+289,Ben Martin,Tsinghua University,"[""backpropagation"", ""sparse retrieval"", ""heterogeneous graphs""]",19,21
+290,Gautam Williams,OpenAI,"[""semantic search""]",11,6
+291,Tom Tanaka,University of California Berkeley,"[""sentiment analysis"", ""image classification"", ""convolutional neural networks"", ""document ranking""]",28,7
+292,Aditya Maurya,ETH Zurich,"[""knowledge graph embedding"", ""named entity recognition"", ""graph attention networks""]",19,14
+293,Sofia Wilson,IIIT Hyderabad,"[""attention mechanism"", ""text classification"", ""regression"", ""dialogue systems""]",28,11
+294,Nadia Lee,University of Toronto,"[""spectral graph theory"", ""dimensionality reduction""]",10,18
+295,Maria Taylor,EPFL,"[""evaluation metrics"", ""association rule mining"", ""word embeddings""]",28,9
+296,Gautam Kumar,OpenAI,"[""dialogue systems"", ""frequent pattern mining"", ""collaborative filtering""]",19,12
+297,Wei Zhou,IIIT Hyderabad,"[""image generation"", ""continual learning"", ""document ranking""]",18,13
+298,Maria Wilson,Peking University,"[""video understanding"", ""recurrent neural networks""]",12,23
+299,Ana Li,IIIT Hyderabad,"[""face recognition"", ""association rule mining"", ""coreference resolution"", ""information extraction""]",34,9
+300,Wei Wang,IIT Bombay,"[""text classification"", ""few-shot learning"", ""evaluation metrics""]",31,8
+301,Hannah Anderson,University of California Berkeley,"[""object detection"", ""transformers""]",7,14
+302,Lucas Wang,Cambridge University,"[""meta-learning"", ""text classification"", ""deep learning"", ""stream mining""]",27,14
+303,Sarah Miller,Peking University,"[""image generation"", ""content-based filtering""]",12,21
+304,Ana Tanaka,Cambridge University,"[""dimensionality reduction"", ""convolutional neural networks""]",13,14
+305,Elena Zhou,OpenAI,"[""graph neural networks""]",7,6
+306,Akira Ahmed,University of Toronto,"[""query expansion"", ""learning to rank"", ""few-shot learning""]",18,10
+307,Vikram Patel,ETH Zurich,"[""text classification"", ""anomaly detection"", ""message passing"", ""optical flow""]",29,26
+308,Ben Lee,Cambridge University,"[""spectral graph theory"", ""face recognition""]",13,1
+309,Kenji Singh,Microsoft Research,"[""text summarization"", ""evaluation metrics""]",18,27
+310,Raj Patel,Cambridge University,"[""transfer learning"", ""graph convolutional networks"", ""meta-learning""]",19,5
+311,Sarah Lee,Microsoft Research,"[""deep learning"", ""pose estimation""]",14,8
+312,Riya Wilson,IIT Bombay,"[""matrix factorization"", ""scene understanding"", ""semantic search""]",23,1
+313,Ishaan Tanaka,DeepMind,"[""image segmentation"", ""attention mechanism"", ""continual learning""]",21,10
+314,David Liu,IISc Bangalore,"[""continual learning"", ""video understanding"", ""cross-domain recommendation""]",21,8
+315,Sarah Davis,OpenAI,"[""learning to rank"", ""cross-domain recommendation"", ""knowledge graph embedding"", ""stream mining""]",24,25
+316,Vikram Wu,Carnegie Mellon University,"[""image classification"", ""sparse retrieval""]",12,17
+317,Riya Patel,Stanford University,"[""variational autoencoders"", ""query expansion"", ""federated learning""]",18,27
+318,Yuki Rodriguez,IBM Research,"[""question answering"", ""content-based filtering""]",15,15
+319,Ben Taylor,Carnegie Mellon University,"[""semantic search"", ""frequent pattern mining""]",22,29
+320,Sofia Maurya,Oxford University,"[""spectral graph theory""]",3,17
+321,Priya Maurya,DeepMind,"[""search engines""]",8,22
+322,Laura Williams,Tsinghua University,"[""graph neural networks""]",8,27
+323,Feng Singh,Meta AI,"[""recurrent neural networks""]",5,12
+324,Amara Rodriguez,OpenAI,"[""generative adversarial networks""]",7,2
+325,Kenji Martin,Google Research,"[""text classification"", ""knowledge graph embedding""]",17,29
+326,Ana Taylor,Cambridge University,"[""session-based recommendation"", ""continual learning""]",10,18
+327,Carlos Williams,Peking University,"[""deep learning"", ""gradient descent""]",10,15
+328,Vikram Liu,Google Research,"[""image classification"", ""spectral graph theory""]",11,5
+329,James Gupta,Meta AI,"[""convolutional neural networks""]",5,20
+330,Aditya Johnson,IISc Bangalore,"[""generative adversarial networks"", ""meta-learning""]",9,2
+331,Riya Smith,Stanford University,"[""image classification""]",5,13
+332,Riya Johnson,IBM Research,"[""attention mechanism"", ""text classification""]",14,10
+333,Gautam Xu,EPFL,"[""document ranking"", ""sparse retrieval"", ""content-based filtering""]",15,10
+334,Tom Johnson,IIT Bombay,"[""scene understanding"", ""3D reconstruction"", ""attention mechanism"", ""search engines""]",15,29
+335,Elena Tanaka,Microsoft Research,"[""search engines"", ""clustering"", ""transformers"", ""session-based recommendation""]",34,26
+336,Tom Lee,Cambridge University,"[""graph attention networks"", ""named entity recognition"", ""scene understanding"", ""cold-start problem""]",30,25
+337,Vikram Miller,Oxford University,"[""dependency parsing"", ""scene understanding""]",4,26
+338,Sam Zhou,Meta AI,"[""search engines""]",10,14
+339,Wei Patel,Tsinghua University,"[""diversity in recommendations"", ""image classification""]",7,7
+340,Lucas Tanaka,Google Research,"[""graph generation""]",6,3
+341,Vikram Williams,Microsoft Research,"[""transformers"", ""optical flow""]",12,22
+342,Zoe Smith,ETH Zurich,"[""variational autoencoders""]",1,26
+343,Wei Gupta,ETH Zurich,"[""dialogue systems"", ""matrix factorization"", ""scene understanding"", ""neural networks""]",29,30
+344,Fatima Williams,EPFL,"[""association rule mining""]",8,23
+345,Feng Liu,Peking University,"[""stream mining"", ""content-based filtering""]",9,13
+346,Sam Rodriguez,IBM Research,"[""visual question answering"", ""pose estimation"", ""bundle recommendation""]",16,29
+347,Aryan Wu,Stanford University,"[""collaborative filtering"", ""dialogue systems"", ""cross-domain recommendation"", ""graph attention networks""]",28,19
+348,Chen Ahmed,Peking University,"[""stream mining"", ""semantic search"", ""knowledge graph embedding""]",26,5
+349,Yuki Xu,University of Toronto,"[""clustering"", ""stream mining""]",18,9
+350,Siddharth Williams,IIIT Hyderabad,"[""spectral graph theory"", ""question answering"", ""group recommendation"", ""text classification""]",29,16
+351,Vikram Tanaka,Stanford University,"[""feature selection""]",6,27
+352,Amara Xu,Meta AI,"[""deep learning""]",6,5
+353,Gautam Brown,IBM Research,"[""neural networks"", ""coreference resolution""]",14,15
+354,Michael Anderson,IIIT Hyderabad,"[""frequent pattern mining"", ""gradient descent"", ""deep learning"", ""dimensionality reduction""]",25,14
+355,Aarav Ahmed,IBM Research,"[""dimensionality reduction"", ""image generation"", ""gradient descent""]",18,27
+356,Aryan Patel,IISc Bangalore,"[""image segmentation"", ""word embeddings""]",7,17
+357,Ishaan Xu,Google Research,"[""optical flow"", ""graph neural networks"", ""reinforcement learning""]",27,13
+358,Akira Brown,MIT,"[""cold-start problem"", ""stream mining"", ""heterogeneous graphs"", ""attention mechanism""]",32,23
+359,David Brown,IBM Research,"[""node classification"", ""matrix factorization"", ""query expansion"", ""meta-learning""]",23,30
+360,Akira Johnson,Tsinghua University,"[""query expansion"", ""heterogeneous graphs""]",18,2
+361,Amara Taylor,Cambridge University,"[""time series analysis"", ""query expansion"", ""convolutional neural networks""]",16,30
+362,Li Ahmed,Microsoft Research,"[""dense retrieval"", ""sentiment analysis""]",8,30
+363,David Singh,IIIT Hyderabad,"[""query expansion"", ""diversity in recommendations""]",8,11
+364,Nadia Wilson,Google Research,"[""reinforcement learning"", ""anomaly detection""]",20,2
+365,Aryan Martin,IISc Bangalore,"[""variational autoencoders"", ""knowledge graphs""]",9,25
+366,James Wu,Microsoft Research,"[""frequent pattern mining"", ""object detection"", ""group recommendation"", ""stream mining""]",30,14
+367,Nadia Brown,Tsinghua University,"[""image classification"", ""variational autoencoders"", ""reinforcement learning""]",25,5
+368,Nadia Wang,Google Research,"[""diversity in recommendations"", ""collaborative filtering""]",11,4
+369,Laura Maurya,Carnegie Mellon University,"[""optical flow"", ""few-shot learning"", ""multi-task learning""]",14,6
+370,Raj Maurya,IIIT Hyderabad,"[""few-shot learning"", ""backpropagation"", ""transfer learning"", ""group recommendation""]",28,3
+371,Nadia Ahmed,IIIT Hyderabad,"[""graph attention networks"", ""diversity in recommendations"", ""reinforcement learning""]",18,29
+372,Nadia Garcia,Tsinghua University,"[""optical flow"", ""scene understanding""]",9,16
+373,Chen Brown,Meta AI,"[""node classification"", ""3D reconstruction""]",10,10
+374,Sarah Wu,Tsinghua University,"[""bundle recommendation""]",7,8
+375,Siddharth Smith,Oxford University,"[""spectral graph theory"", ""few-shot learning""]",18,10
+376,Aarav Liu,DeepMind,"[""web crawling"", ""cold-start problem"", ""matrix factorization""]",22,11
+377,Raj Xu,IISc Bangalore,"[""scene understanding"", ""content-based filtering""]",11,23
+378,Fatima Miller,Peking University,"[""text summarization"", ""graph neural networks"", ""collaborative filtering""]",24,24
+379,Siddharth Singh,Tsinghua University,"[""content-based filtering"", ""cold-start problem""]",14,27
+380,Omar Li,ETH Zurich,"[""query expansion""]",7,19
+381,Vikram Garcia,ETH Zurich,"[""message passing""]",4,15
+382,Kenji Xu,OpenAI,"[""graph attention networks""]",4,5
+383,Laura Johnson,Carnegie Mellon University,"[""named entity recognition"", ""link prediction"", ""cold-start problem""]",21,15
+384,Zoe Miller,Stanford University,"[""dimensionality reduction"", ""anomaly detection"", ""knowledge graph embedding"", ""time series analysis""]",25,26
+385,Michael Wang,EPFL,"[""few-shot learning""]",8,22
+386,Maria Garcia,Microsoft Research,"[""query expansion""]",2,25
+387,Aarav Chen,IIIT Hyderabad,"[""dependency parsing"", ""classification"", ""regression""]",23,19
+388,Riya Li,Google Research,"[""message passing"", ""dense retrieval"", ""anomaly detection"", ""named entity recognition""]",30,1
+389,Ana Chen,University of Toronto,"[""session-based recommendation"", ""visual question answering""]",14,15
+390,Feng Patel,DeepMind,"[""session-based recommendation"", ""heterogeneous graphs"", ""meta-learning"", ""community detection""]",25,11
+391,Aryan Taylor,Cambridge University,"[""image classification"", ""regression""]",15,18
+392,David Lee,Cambridge University,"[""message passing"", ""object detection"", ""graph convolutional networks"", ""language modeling""]",25,21
+393,Raj Liu,ETH Zurich,"[""evaluation metrics""]",6,15
+394,Zhang Martin,Carnegie Mellon University,"[""deep learning"", ""coreference resolution"", ""dialogue systems"", ""3D reconstruction""]",30,19
+395,Michael Lee,Tsinghua University,"[""spectral graph theory"", ""federated learning""]",15,22
+396,Siddharth Patel,Microsoft Research,"[""sparse retrieval"", ""diversity in recommendations"", ""evaluation metrics""]",17,19
+397,Ben Li,Peking University,"[""spectral graph theory"", ""web crawling"", ""text summarization""]",37,30
+398,Zhang Brown,EPFL,"[""collaborative filtering"", ""continual learning""]",10,10
+399,Ben Garcia,Meta AI,"[""sentiment analysis"", ""classification"", ""diversity in recommendations""]",25,20
+400,Carlos Singh,Cambridge University,"[""link prediction"", ""language modeling"", ""frequent pattern mining"", ""dimensionality reduction""]",26,18
+401,Kenji Davis,IISc Bangalore,"[""collaborative filtering"", ""graph generation""]",8,2
+402,Maria Ahmed,IBM Research,"[""text classification"", ""word embeddings"", ""diversity in recommendations"", ""search engines""]",27,21
+403,Siddharth Martin,Carnegie Mellon University,"[""knowledge graph embedding"", ""community detection"", ""frequent pattern mining"", ""question answering""]",29,19
+404,Aditya Wu,Tsinghua University,"[""video understanding"", ""convolutional neural networks""]",10,8
+405,Vikram Kumar,OpenAI,"[""spectral graph theory"", ""query expansion""]",7,18
+406,Sofia Chen,IIIT Hyderabad,"[""optical flow""]",5,27
+407,Michael Rodriguez,IIIT Hyderabad,"[""community detection""]",6,7
+408,Hannah Kumar,Tsinghua University,"[""graph generation""]",6,12
+409,Ana Maurya,ETH Zurich,"[""image segmentation""]",5,26
+410,Zhang Wang,IISc Bangalore,"[""evaluation metrics"", ""link prediction"", ""question answering""]",22,5
+411,Feng Wu,Google Research,"[""query expansion""]",4,18
+412,James Smith,Peking University,"[""content-based filtering"", ""video understanding""]",10,19
+413,Sofia Zhang,Meta AI,"[""text classification""]",2,30
+414,Alex Kim,Oxford University,"[""multi-task learning"", ""image classification""]",17,23
+415,Li Xu,Oxford University,"[""graph neural networks"", ""frequent pattern mining""]",15,19
+416,James Tanaka,Microsoft Research,"[""cold-start problem"", ""graph generation"", ""variational autoencoders"", ""transfer learning""]",19,17
+417,James Wang,IIT Bombay,"[""spectral graph theory"", ""frequent pattern mining"", ""content-based filtering""]",23,1
+418,Maria Yang,Microsoft Research,"[""dimensionality reduction""]",5,7
+419,Feng Miller,IIIT Hyderabad,"[""content-based filtering"", ""image generation"", ""knowledge graphs""]",15,19
+420,Siddharth Wu,DeepMind,"[""transformers"", ""recurrent neural networks"", ""meta-learning""]",14,1
+421,David Maurya,Peking University,"[""deep learning"", ""link prediction"", ""information extraction"", ""multi-task learning""]",20,6
+422,Michael Kim,Cambridge University,"[""cross-domain recommendation""]",5,2
+423,Omar Tanaka,University of California Berkeley,"[""object detection"", ""link prediction"", ""transfer learning""]",28,1
+424,Amara Davis,MIT,"[""regression"", ""community detection""]",11,1
+425,Raj Wang,EPFL,"[""association rule mining"", ""variational autoencoders""]",19,13
+426,Aryan Chen,Microsoft Research,"[""cross-domain recommendation"", ""scene understanding"", ""text classification""]",17,25
+427,Tom Singh,Cambridge University,"[""evaluation metrics""]",6,15
+428,Maria Williams,IISc Bangalore,"[""named entity recognition"", ""graph attention networks""]",12,22
+429,Riya Yang,Oxford University,"[""transfer learning"", ""meta-learning""]",11,25
+430,Ben Singh,EPFL,"[""session-based recommendation"", ""link prediction"", ""collaborative filtering"", ""text classification""]",26,9
+431,Ana Johnson,IBM Research,"[""backpropagation"", ""scene understanding"", ""dialogue systems""]",24,20
+432,Omar Kumar,OpenAI,"[""image segmentation""]",6,13
+433,Ben Johnson,Google Research,"[""sparse retrieval"", ""variational autoencoders"", ""feature selection"", ""neural networks""]",24,30
+434,Li Davis,Cambridge University,"[""query expansion"", ""knowledge graph embedding"", ""bundle recommendation"", ""time series analysis""]",21,25
+435,Sarah Wilson,IIT Bombay,"[""gradient descent""]",11,3
+436,Aarav Kim,Microsoft Research,"[""recurrent neural networks"", ""attention mechanism""]",10,17
+437,Kenji Tanaka,IIIT Hyderabad,"[""link prediction"", ""graph convolutional networks"", ""reinforcement learning"", ""dimensionality reduction""]",24,20
+438,Chen Kim,Carnegie Mellon University,"[""visual question answering""]",3,17
+439,Zhang Tanaka,Meta AI,"[""visual question answering""]",7,24
+440,Hannah Brown,Stanford University,"[""federated learning"", ""spectral graph theory"", ""evaluation metrics"", ""learning to rank""]",23,10
+441,Aarav Wang,OpenAI,"[""neural networks"", ""machine translation""]",21,12
+442,Tom Patel,Tsinghua University,"[""question answering"", ""cross-domain recommendation"", ""multi-task learning""]",20,24
+443,Raj Kim,IIT Bombay,"[""pose estimation""]",3,21
+444,Sam Patel,Cambridge University,"[""attention mechanism"", ""clustering"", ""query expansion""]",22,12
+445,David Kim,University of California Berkeley,"[""document ranking""]",9,8
+446,Sofia Ahmed,EPFL,"[""neural networks""]",8,2
+447,Nadia Zhou,IIIT Hyderabad,"[""text summarization"", ""convolutional neural networks""]",13,26
+448,Li Johnson,Google Research,"[""collaborative filtering"", ""optical flow"", ""variational autoencoders"", ""document ranking""]",28,4
+449,Sofia Taylor,EPFL,"[""text summarization""]",12,26
+450,Tom Anderson,University of Toronto,"[""generative adversarial networks"", ""message passing"", ""image generation"", ""visual question answering""]",20,3
+451,Yuki Wu,Google Research,"[""web crawling"", ""image classification"", ""message passing""]",14,19
+452,Siddharth Wilson,Oxford University,"[""time series analysis"", ""image classification""]",7,1
+453,Gautam Rodriguez,Microsoft Research,"[""neural networks"", ""matrix factorization"", ""deep learning""]",20,28
+454,Laura Chen,Meta AI,"[""feature selection"", ""image segmentation""]",9,16
+455,Alex Davis,IBM Research,"[""transfer learning"", ""recurrent neural networks"", ""object detection""]",17,14
+456,Ana Singh,Oxford University,"[""anomaly detection""]",9,21
+457,Alex Martin,Tsinghua University,"[""image segmentation"", ""video understanding""]",16,28
+458,Li Zhou,EPFL,"[""content-based filtering"", ""collaborative filtering"", ""graph generation"", ""optical flow""]",24,3
+459,Fatima Davis,University of California Berkeley,"[""named entity recognition""]",5,6
+460,Riya Maurya,Google Research,"[""graph attention networks"", ""continual learning"", ""dimensionality reduction""]",13,25
+461,Ishaan Yang,Cambridge University,"[""transfer learning""]",6,26
+462,Laura Xu,University of Toronto,"[""coreference resolution""]",7,5
+463,Ana Wang,IBM Research,"[""group recommendation"", ""graph neural networks""]",13,2
+464,Laura Kim,DeepMind,"[""backpropagation"", ""graph convolutional networks""]",17,18
+465,Aryan Maurya,University of California Berkeley,"[""text classification""]",7,1
+466,Alex Xu,Microsoft Research,"[""multi-task learning"", ""information extraction""]",14,12
+467,Amara Ahmed,DeepMind,"[""information extraction""]",11,26
+468,Carlos Brown,Stanford University,"[""continual learning"", ""recurrent neural networks"", ""message passing""]",15,6
+469,Yuki Martin,Cambridge University,"[""clustering"", ""backpropagation"", ""cold-start problem"", ""link prediction""]",27,12
+470,Feng Zhou,Oxford University,"[""3D reconstruction"", ""graph generation""]",13,2
+471,Hannah Tanaka,OpenAI,"[""clustering"", ""graph attention networks"", ""stream mining""]",16,2
+472,Ana Kim,EPFL,"[""text classification"", ""knowledge graph embedding"", ""information extraction"", ""feature selection""]",28,21
+473,Aditya Liu,Google Research,"[""association rule mining"", ""time series analysis"", ""frequent pattern mining""]",22,30
+474,Yuki Patel,MIT,"[""diversity in recommendations"", ""optical flow"", ""language modeling""]",17,11
+475,Zoe Johnson,Stanford University,"[""3D reconstruction""]",7,26
+476,Zhang Johnson,EPFL,"[""meta-learning"", ""image classification""]",9,9
+477,Alex Wilson,Google Research,"[""document ranking"", ""diversity in recommendations""]",4,30
+478,Elena Garcia,Google Research,"[""dense retrieval"", ""collaborative filtering""]",12,30
+479,Zhang Ahmed,OpenAI,"[""query expansion"", ""sentiment analysis"", ""word embeddings""]",21,18
+480,Siddharth Anderson,EPFL,"[""attention mechanism""]",3,20
+481,Gautam Ahmed,Oxford University,"[""deep learning"", ""matrix factorization"", ""evaluation metrics"", ""information extraction""]",37,11
+482,Aditya Davis,Google Research,"[""federated learning"", ""feature selection""]",14,3
+483,Omar Singh,Peking University,"[""knowledge graphs""]",5,11
+484,Carlos Garcia,IISc Bangalore,"[""frequent pattern mining"", ""collaborative filtering"", ""text summarization"", ""search engines""]",26,26
+485,Maria Johnson,Peking University,"[""cold-start problem"", ""visual question answering""]",10,5
+486,Yuki Liu,IISc Bangalore,"[""language modeling""]",13,11
+487,Siddharth Davis,University of Toronto,"[""variational autoencoders"", ""image segmentation"", ""session-based recommendation""]",21,6
+488,Ana Xu,ETH Zurich,"[""graph generation"", ""neural networks"", ""pose estimation""]",25,8
+489,Amara Li,Microsoft Research,"[""few-shot learning"", ""deep learning"", ""transformers""]",26,15
+490,Gautam Garcia,University of Toronto,"[""variational autoencoders"", ""convolutional neural networks"", ""video understanding"", ""gradient descent""]",31,9
+491,Aryan Brown,Carnegie Mellon University,"[""question answering"", ""cold-start problem"", ""machine translation""]",21,18
+492,Aditya Martin,Cambridge University,"[""learning to rank"", ""node classification""]",6,2
+493,Feng Gupta,Peking University,"[""stream mining"", ""time series analysis"", ""pose estimation"", ""image generation""]",31,8
+494,Aryan Anderson,Stanford University,"[""document ranking"", ""stream mining"", ""frequent pattern mining"", ""named entity recognition""]",22,12
+495,Aarav Martin,IISc Bangalore,"[""video understanding""]",7,16
+496,Fatima Chen,Cambridge University,"[""dialogue systems""]",4,21
+497,Ben Kumar,IIIT Hyderabad,"[""heterogeneous graphs"", ""frequent pattern mining"", ""pose estimation"", ""transfer learning""]",29,13
+498,Elena Li,Tsinghua University,"[""cross-domain recommendation"", ""language modeling"", ""graph generation"", ""recurrent neural networks""]",25,15
+499,Sam Kim,Stanford University,"[""optical flow"", ""query expansion""]",9,5
